@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Catering &amp; Rental Quote | Burgercion Events</title>
+  <meta name="description" content="Request a customized catering, food cart, and party rental quote for your Central Florida event via WhatsApp.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/lt_avatar.jpg" alt="Burgercion Events logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">Burgercion Events</span>
+          <span class="brand-sub">Central Florida &bull; Burgers + Carts</span>
+        </div>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="packages.html">Menu &amp; Rentals</a>
+        <a href="quote.html" class="active">Event Quote</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="social-circle-icons">
+          <a href="https://www.instagram.com/burgercionevents/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://wa.me/14073642464" target="_blank" rel="noopener" class="social-circle" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a>
+        </div>
+        <a href="quote.html" class="btn-cta-pill">Request Quote &#8599;</a>
+        <button id="hamburgerBtn" class="hamburger-btn" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer">
+    <nav class="mobile-nav-list">
+      <a href="index.html"><span>Home</span><span>&#8594;</span></a>
+      <a href="packages.html"><span>Menu &amp; Rentals</span><span>&#8594;</span></a>
+      <a href="quote.html" class="active"><span>Request Event Quote</span><span>&#8594;</span></a>
+      <a href="gallery.html"><span>Event Gallery</span><span>&#8594;</span></a>
+      <a href="contact.html"><span>Central FL Coverage</span><span>&#8594;</span></a>
+    </nav>
+    <div class="mobile-drawer-footer"><a href="https://wa.me/14073642464" target="_blank" rel="noopener" class="btn-hero-primary">WhatsApp +1 (407) 364-2464</a></div>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="hero-badge"><span class="live-beacon"></span><span>Catering &amp; Party Rental Booking Brief</span></div>
+      <h1>Request Your Event Quote</h1>
+      <p>Share your estimated headcount, Central Florida event location, food cart selection, and rental requirements to message us directly on WhatsApp.</p>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="contact-form-card glide-in">
+            <h2>Event Quote Estimator</h2>
+            <p class="section-desc">Sends a formatted brief directly to +1 (407) 364-2464.</p>
+
+            <form id="eventQuoteForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="evName">Host / Organizer Name</label>
+                  <input id="evName" type="text" placeholder="e.g. Mateo Ramirez" required>
+                </div>
+                <div class="form-group">
+                  <label for="evGuests">Estimated Headcount</label>
+                  <input id="evGuests" type="text" placeholder="e.g. 60 Guests" required>
+                </div>
+                <div class="form-group">
+                  <label for="evLocation">Event City / Venue Address</label>
+                  <input id="evLocation" type="text" placeholder="e.g. Kissimmee / Lake Nona / Orlando" required>
+                </div>
+                <div class="form-group">
+                  <label for="evDate">Event Date &amp; Hours</label>
+                  <input id="evDate" type="text" placeholder="e.g. Dec 12, 6 PM - 10 PM" required>
+                </div>
+                <div class="form-group">
+                  <label for="evCart">Food Cart Setup</label>
+                  <select id="evCart">
+                    <option value="Live Staffed Mobile Food Cart">Live Staffed Mobile Food Cart</option>
+                    <option value="Full Street-Food Buffet Drop-Off">Full Street-Food Buffet Drop-Off</option>
+                    <option value="Food Cart + Party Rentals Bundle">Food Cart + Party Rentals Bundle</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="evMenu">Menu Focus</label>
+                  <select id="evMenu">
+                    <option value="Hamburguesas (Clasica, Atrevida, Poderosa, Dulce Picante)">Artisanal Burgers + Fries</option>
+                    <option value="Burgers + Choripanes + Tequenos">Burgers + Choripanes + Tequenos</option>
+                    <option value="Custom Mix + Salads + Cilantro Garlic Sauce">Custom Full Event Spread</option>
+                  </select>
+                </div>
+                <div class="form-group full">
+                  <label>Party Rentals Needed</label>
+                  <div style="display:flex; flex-wrap:wrap; gap:0.9rem; padding-top:0.35rem;">
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="rental" value="Tables &amp; Folding Chairs" style="width:auto;"> Tables &amp; Chairs</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="rental" value="Tablecloths &amp; Serving Stations" style="width:auto;"> Linens &amp; Stations</label>
+                    <label style="display:inline-flex; align-items:center; gap:0.4rem; font-weight:500;"><input type="checkbox" name="rental" value="Event Setup / Canopy Tent" style="width:auto;"> Tent / Setup Gear</label>
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="btn-form-submit">
+                <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg>
+                Send Event Brief on WhatsApp
+              </button>
+            </form>
+          </div>
+
+          <aside class="info-panel glide-in">
+            <img src="assets/images/cart_rentals.jpg" alt="Burgercion outdoor catering and rentals">
+            <div class="info-panel-body">
+              <h3>Central Florida Event Dispatch</h3>
+              <p style="font-size:0.9rem; color:#fde68a;">We confirm availability for backyard parties, HOA events, birthdays, and corporate lunches.</p>
+              <ul class="check-list">
+                <li>Serving Orlando, Kissimmee, Winter Park &amp; Central FL</li>
+                <li>Also cooking weekend street favorites Fri-Sun</li>
+                <li>Direct DM &amp; WhatsApp confirmation</li>
+              </ul>
+              <a href="tel:+14073642464" class="btn-cta-pill">Call +1 (407) 364-2464</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="brand-link"><img src="assets/images/lt_avatar.jpg" alt="Burgercion Events" class="brand-logo"><div class="brand-text"><span class="brand-name" style="color:#fbbf24;">Burgercion Events</span><span class="brand-sub" style="color:#d4d4d8;">Central Florida</span></div></div></div>
+      <div class="footer-col"><h4>Navigation</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="packages.html">Menu &amp; Rentals</a></li><li><a href="quote.html">Event Quote</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Direct</h4><ul class="footer-links"><li><a href="https://wa.me/14073642464" target="_blank" rel="noopener">+1 (407) 364-2464</a></li><li><a href="https://www.instagram.com/burgercionevents/" target="_blank" rel="noopener">@burgercionevents</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Burgercion Events</span><span>Central Florida</span></div>
+  </footer>
+  <a href="https://wa.me/14073642464" target="_blank" rel="noopener" class="floating-wa-btn" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm6.6 18.23c-.28.79-1.63 1.51-2.26 1.61-.58.09-1.32.13-2.13-.13-.49-.16-1.12-.36-1.93-.71-3.39-1.46-5.6-4.88-5.77-5.11-.17-.23-1.38-1.84-1.38-3.51s.87-2.49 1.18-2.83c.31-.34.68-.42.9-.42h.65c.21 0 .49-.08.77.59.28.68.96 2.35 1.04 2.52.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.45-.51.6-.17.17-.35.36-.15.7.2.34.89 1.47 1.91 2.38 1.31 1.17 2.42 1.53 2.76 1.7.34.17.54.14.74-.08.2-.23.85-.99 1.08-1.33.23-.34.45-.28.76-.17.31.11 1.98.93 2.32 1.1.34.17.57.25.65.4.08.14.08.83-.2 1.62z"/></svg></a>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
